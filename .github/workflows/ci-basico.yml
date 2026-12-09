@@ -1,6 +1,6 @@
 name: 🚀 CI Básico
 
-# Quando executar este workflow - 
+# Quando executar este workflow 
 on:
   push:
     branches: [ main ]
